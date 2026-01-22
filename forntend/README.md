@@ -19,4 +19,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
-HIt STAR ⭐ if you like the project
+Hit STAR ⭐ if you like the project
